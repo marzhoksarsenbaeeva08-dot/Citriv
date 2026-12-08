@@ -31,7 +31,6 @@ h1 em, h2 em { color: #df9025; font-style: normal; }
 .stats b { font-size: 24px; }
 .stats span { font-size: 10px; color: #849080; }
 
-/* СУРЕТ ЖӘНЕ АНИМАЦИЯ БӨЛІМІ */
 .fruit { height: 400px; display: grid; place-items: center; position: relative; }
 
 .company-img {
@@ -219,7 +218,6 @@ footer span, footer > a:last-child { font-size: 9px; color: #858e80; text-decora
 .modal-box > span, .modal-box > b { color: #d18a24; font-size: 11px; }
 .x { position: absolute; right: 12px; top: 8px; border: 0; background: none; font-size: 30px; cursor: pointer; }
 
-/* ҰРАН ТЕРЕЗЕСІНІҢ СТИЛІ */
 .quote-modal { display: none; position: fixed; inset: 0; z-index: 100; align-items: center; justify-content: center; background: rgba(16, 40, 25, 0.7); backdrop-filter: blur(4px); padding: 20px; }
 .quote-modal.show { display: flex; }
 .quote-box { position: relative; background: #fbfaf5; border-left: 6px solid #df9025; border-radius: 12px; padding: 30px 25px; max-width: 400px; width: 100%; box-shadow: 0 20px 40px rgba(0,0,0,0.25); animation: popIn 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
