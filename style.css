@@ -1982,3 +1982,18 @@ footer > a:last-child {
     grid-template-columns: 1fr;
   }
 }
+/* Басты беттегі оң жақ «Қалдықтан — жаңа материал» панелін алып тастау */
+.hero-right-col,
+.hero-side-card {
+  display: none !important;
+}
+
+#home.hero {
+  display: block !important;
+  grid-template-columns: 1fr !important;
+}
+
+.hero-left-col {
+  width: 100% !important;
+  max-width: 1100px;
+}
