@@ -25,45 +25,55 @@
 
   <main>
     <section class="hero" id="home">
-      <div class="hero-main">
+    <section class="hero" id="home">
+      <div class="hero-left-col">
         <div class="hero-tag">BIOCITRUS · ALMATY</div>
-        <h1>Цитрус қабығынан — <em>табиғи биоқаптама.</em></h1>
-        <p class="lead">Күнделікті тасталатын мандарин, апельсин және лимон қабығындағы пектин негізінде жаңа буын қаптамасын әзірлейтін стартап.</p>
+
+        <h1>Цитрус қалдықтарын — <em>табиғи биоыдырайтын қаптамаға</em> айналдыратын шешім.</h1>
+
+        <p class="lead">Күнделікті тасталатын мандарин, апельсин және лимон қабығындағы табиғи пектин негізінде экологиялық биопленка жасауға бағытталған жоба.</p>
+
         <div class="hero-cta">
           <a class="btn" href="#about">Жобаны таныстыру ↓</a>
         </div>
+
+        <!-- Тақырып пен батырманың дәл астындағы фото-блок -->
+        <div class="hero-photo-under" id="companyPhoto" role="button" tabindex="0" aria-label="BioCitrus ұранын ашу">
+          <img src="images/company.jpg" alt="BioCitrus компаниясы және зертхана"
+            onerror="this.style.display='none'; document.getElementById('heroPhotoFallback').style.display='flex';">
+
+          <div class="hero-photo-fallback" id="heroPhotoFallback">
+            <div class="hpf-top">
+              <span>BIOCITRUS PHOTO SLOT</span>
+              <b>Басып көр 👆</b>
+            </div>
+            <div class="hpf-mid">
+              <span>🍊 → 🧪 → 🌿</span>
+              <strong>Компания фотосын <code>images/company.jpg</code> етіп жүктеңіз</strong>
+              <small>Сурет жүктелгенде осы орында бірден ашылады</small>
+            </div>
+          </div>
+
+          <div class="hero-photo-bar">
+            <span>BIOCITRUS · ЭКО-ҚАПТАМА</span>
+            <b>Ұранды ашу 👆</b>
+          </div>
+        </div>
       </div>
 
-      <div class="hero-stage" id="companyPhoto" role="button" tabindex="0" aria-label="BioCitrus ұранын ашу">
-        <div class="stage-glow"></div>
-        <div class="stage-top">
-          <span class="stage-pill">ECO LAB CONCEPT</span>
-          <span class="stage-tap">Басып көр 👆</span>
-        </div>
-
-        <div class="stage-chain">
-          <div class="stage-item">
-            <span class="stage-emoji">🍊</span>
-            <b>Қабық</b>
-          </div>
-          <span class="stage-plus">+</span>
-          <div class="stage-item">
-            <span class="stage-emoji">💧</span>
-            <b>Пектин &amp; Су</b>
-          </div>
-          <span class="stage-eq">=</span>
-          <div class="stage-item highlight">
-            <span class="stage-emoji">🌿</span>
-            <b>Биопленка</b>
-          </div>
-        </div>
-
-        <div class="stage-quote">
-          «Қалдық — соңы емес, жаңа материалдың бастауы.»
+      <div class="hero-right-col">
+        <div class="hero-side-card">
+          <span class="hsc-label">НЕГІЗГІ ИДЕЯ</span>
+          <h3>Қалдықтан — <em>жаңа материал</em></h3>
+          <p>Пектин + су + глицерин үйлесімі арқылы пластикке балама болатын биопленка үлгілерін зерттейміз.</p>
+          <ul class="hsc-list">
+            <li><span>01</span> Цитрус қабығын жинау және өңдеу</li>
+            <li><span>02</span> Табиғи пектин негізін бөліп алу</li>
+            <li><span>03</span> Биопленка үлгілерін қалыптастыру</li>
+          </ul>
         </div>
       </div>
     </section>
-
     <section id="about">
       <p class="num">01 — ABOUT US</p>
       <div class="two">
