@@ -76,3 +76,22 @@ if (compPhoto && qModal) {
     }
   });
 }
+/* EQUIPMENT СҮЗГІСІ */
+const eqTabs = document.querySelectorAll('.eq-tab');
+const eqCards = document.querySelectorAll('.eq-card');
+
+eqTabs.forEach(tab => {
+  tab.addEventListener('click', () => {
+    eqTabs.forEach(t => t.classList.remove('active'));
+    tab.classList.add('active');
+
+    const filter = tab.dataset.filter;
+    eqCards.forEach(card => {
+      if (filter === 'all' || card.dataset.cat === filter) {
+        card.classList.remove('hide');
+      } else {
+        card.classList.add('hide');
+      }
+    });
+  });
+});
