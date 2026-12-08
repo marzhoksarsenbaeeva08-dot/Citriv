@@ -179,35 +179,135 @@
       <p class="eyebrow">ӨНДІРІСТІК ЖАБДЫҚТАР</p>
       <h2>Әр кезеңге — <em>қажетті құрал.</em></h2>
       <p class="note">Бағалар — алдын ала бюджеттік бағалау. Сатып алу алдында жеткізушіден нақты модель, шыққан ел, шығарылған жыл, кепілдік және коммерциялық ұсыныс сұралады.</p>
-      <div class="table-scroll">
-        <table>
-          <thead>
-            <tr><th>Жабдық</th><th>Қолданылуы</th><th>Жоспарлық баға</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>Кептіру шкафы</td><td>Шикізат пен үлгіні кептіру</td><td>605 900 ₸</td></tr>
-            <tr><td>Магнитті араластырғыш</td><td>Қоспаны араластыру</td><td>250 000 ₸</td></tr>
-            <tr><td>Дәлдігі жоғары таразы</td><td>Құрамды өлшеу</td><td>86 900 ₸</td></tr>
-            <tr><td>pH-метр</td><td>Ерітінді pH-ын өлшеу</td><td>101 900 ₸</td></tr>
-            <tr><td>Су моншасы</td><td>Бақыланатын қыздыру</td><td>132 900 ₸</td></tr>
-            <tr><td>Шикізат ұнтақтағыш</td><td>Қабықты ұсақтау</td><td>180 000 ₸</td></tr>
-            <tr><td>Экстракциялық ыдыс</td><td>Шикізатты өңдеу</td><td>650 000 ₸</td></tr>
-            <tr><td>Сүзгілеу жүйесі</td><td>Қоспаны сүзу</td><td>350 000 ₸</td></tr>
-            <tr><td>Қалыптар мен құю үстелі</td><td>Пленка пішіндеу</td><td>450 000 ₸</td></tr>
-            <tr><td>Пленка кептіру шкафы</td><td>Пленканы кептіру</td><td>900 000 ₸</td></tr>
-            <tr><td>Қаптама жабу аппараты</td><td>Дайын қаптаманы жабу</td><td>120 000 ₸</td></tr>
-            <tr><td>Тоңазытқыш</td><td>Материалдарды сақтау</td><td>250 000 ₸</td></tr>
-            <tr><td>Қосымша таразы</td><td>Қойма есебі</td><td>70 000 ₸</td></tr>
-            <tr><td>Үстелдер, раковина, сөрелер</td><td>Жұмыс орны</td><td>450 000 ₸</td></tr>
-            <tr><td>Желдету жүйесі</td><td>Ауа алмасу</td><td>700 000 ₸</td></tr>
-            <tr><td>Электр және су монтажы</td><td>Инженерлік жүйе</td><td>500 000 ₸</td></tr>
-          </tbody>
-          <tfoot>
-            <tr><td colspan="2">Жоспарлық жиыны</td><td>5 747 600 ₸</td></tr>
-          </tfoot>
-        </table>
+
+      <div class="eq-filters">
+        <button class="eq-tab active" data-filter="all">Барлығы (16)</button>
+        <button class="eq-tab" data-filter="lab">🔬 Зертхана (5)</button>
+        <button class="eq-tab" data-filter="prod">⚙️ Өндіріс (6)</button>
+        <button class="eq-tab" data-filter="infra">🏗️ Цех және инженерлік (5)</button>
       </div>
-      <p class="note">Жабдықтардың нақты моделі, өндірушісі, шыққан жылы мен бағасы әлі расталмаған. Кестедегі сомалар — жобаға арналған алдын ала бағалар.</p>
+
+      <div class="eq-grid" id="eqGrid">
+        <article class="eq-card" data-cat="lab">
+          <div class="eq-head"><span class="eq-ico">🌡️</span><span class="eq-cat">ЗЕРТХАНА</span></div>
+          <h3>Кептіру шкафы</h3>
+          <p>Шикізат пен үлгіні кептіру</p>
+          <div class="eq-price">605 900 ₸</div>
+        </article>
+
+        <article class="eq-card" data-cat="lab">
+          <div class="eq-head"><span class="eq-ico">🌀</span><span class="eq-cat">ЗЕРТХАНА</span></div>
+          <h3>Магнитті араластырғыш</h3>
+          <p>Қоспаны біркелкі араластыру</p>
+          <div class="eq-price">250 000 ₸</div>
+        </article>
+
+        <article class="eq-card" data-cat="lab">
+          <div class="eq-head"><span class="eq-ico">⚖️</span><span class="eq-cat">ЗЕРТХАНА</span></div>
+          <h3>Дәлдігі жоғары таразы</h3>
+          <p>Құрамды дәл өлшеу</p>
+          <div class="eq-price">86 900 ₸</div>
+        </article>
+
+        <article class="eq-card" data-cat="lab">
+          <div class="eq-head"><span class="eq-ico">🧪</span><span class="eq-cat">ЗЕРТХАНА</span></div>
+          <h3>pH-метр</h3>
+          <p>Ерітінді pH-ын өлшеу</p>
+          <div class="eq-price">101 900 ₸</div>
+        </article>
+
+        <article class="eq-card" data-cat="lab">
+          <div class="eq-head"><span class="eq-ico">♨️</span><span class="eq-cat">ЗЕРТХАНА</span></div>
+          <h3>Су моншасы</h3>
+          <p>Бақыланатын қыздыру</p>
+          <div class="eq-price">132 900 ₸</div>
+        </article>
+
+        <article class="eq-card" data-cat="prod">
+          <div class="eq-head"><span class="eq-ico">⚙️</span><span class="eq-cat">ӨНДІРІС</span></div>
+          <h3>Шикізат ұнтақтағыш</h3>
+          <p>Цитрус қабығын ұсақтау</p>
+          <div class="eq-price">180 000 ₸</div>
+        </article>
+
+        <article class="eq-card" data-cat="prod">
+          <div class="eq-head"><span class="eq-ico">⚗️</span><span class="eq-cat">ӨНДІРІС</span></div>
+          <h3>Экстракциялық ыдыс</h3>
+          <p>Шикізатты өңдеу және пектин бөлу</p>
+          <div class="eq-price">650 000 ₸</div>
+        </article>
+
+        <article class="eq-card" data-cat="prod">
+          <div class="eq-head"><span class="eq-ico">💧</span><span class="eq-cat">ӨНДІРІС</span></div>
+          <h3>Сүзгілеу жүйесі</h3>
+          <p>Қоспаны тазарту және сүзу</p>
+          <div class="eq-price">350 000 ₸</div>
+        </article>
+
+        <article class="eq-card" data-cat="prod">
+          <div class="eq-head"><span class="eq-ico">📐</span><span class="eq-cat">ӨНДІРІС</span></div>
+          <h3>Қалыптар мен құю үстелі</h3>
+          <p>Пленка пішіндеу</p>
+          <div class="eq-price">450 000 ₸</div>
+        </article>
+
+        <article class="eq-card" data-cat="prod">
+          <div class="eq-head"><span class="eq-ico">🔥</span><span class="eq-cat">ӨНДІРІС</span></div>
+          <h3>Пленка кептіру шкафы</h3>
+          <p>Дайын пленканы кептіру</p>
+          <div class="eq-price">900 000 ₸</div>
+        </article>
+
+        <article class="eq-card" data-cat="prod">
+          <div class="eq-head"><span class="eq-ico">📦</span><span class="eq-cat">ӨНДІРІС</span></div>
+          <h3>Қаптама жабу аппараты</h3>
+          <p>Дайын қаптаманы бекіту</p>
+          <div class="eq-price">120 000 ₸</div>
+        </article>
+
+        <article class="eq-card" data-cat="infra">
+          <div class="eq-head"><span class="eq-ico">❄️</span><span class="eq-cat">ЦЕХ</span></div>
+          <h3>Тоңазытқыш</h3>
+          <p>Материалдарды сақтау</p>
+          <div class="eq-price">250 000 ₸</div>
+        </article>
+
+        <article class="eq-card" data-cat="infra">
+          <div class="eq-head"><span class="eq-ico">📊</span><span class="eq-cat">ЦЕХ</span></div>
+          <h3>Қосымша таразы</h3>
+          <p>Қойма есебі</p>
+          <div class="eq-price">70 000 ₸</div>
+        </article>
+
+        <article class="eq-card" data-cat="infra">
+          <div class="eq-head"><span class="eq-ico">🪑</span><span class="eq-cat">ЦЕХ</span></div>
+          <h3>Үстелдер, раковина, сөрелер</h3>
+          <p>Жұмыс орнын жабдықтау</p>
+          <div class="eq-price">450 000 ₸</div>
+        </article>
+
+        <article class="eq-card" data-cat="infra">
+          <div class="eq-head"><span class="eq-ico">💨</span><span class="eq-cat">ИНЖЕНЕРЛІК</span></div>
+          <h3>Желдету жүйесі</h3>
+          <p>Цехтағы ауа алмасу</p>
+          <div class="eq-price">700 000 ₸</div>
+        </article>
+
+        <article class="eq-card" data-cat="infra">
+          <div class="eq-head"><span class="eq-ico">⚡</span><span class="eq-cat">ИНЖЕНЕРЛІК</span></div>
+          <h3>Электр және су монтажы</h3>
+          <p>Инженерлік желілерді қосу</p>
+          <div class="eq-price">500 000 ₸</div>
+        </article>
+      </div>
+
+      <div class="eq-total-bar">
+        <div>
+          <span>16 ЖАБДЫҚ БОЙЫНША ЖОСПАРЛЫҚ ЖИЫНЫ</span>
+          <small>Жабдықтардың нақты моделі, өндірушісі, шыққан жылы мен бағасы әлі расталмаған. Сомалар — алдын ала бағалау.</small>
+        </div>
+        <b>5 747 600 ₸</b>
+      </div>
     </section>
 
     <section class="pale" id="team">
