@@ -1,4 +1,4 @@
-* { box-sizing: border-box; }
+99* { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 85px; }
 body { margin: 0; background: #f8f7f1; color: #1d402b; font-family: Arial, sans-serif; }
 
@@ -269,4 +269,42 @@ footer span, footer > a:last-child { font-size: 9px; color: #858e80; text-decora
   .team-grid, .roadmap { grid-template-columns: 1fr; }
   .stats { gap: 10px; }
   .stats span { max-width: 85px; }
+}
+/* ҰСЫНУ БАҒЫТТАРЫ (TARGET MARKETS) */
+.market-grid {
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 30px;
+}
+.market-card {
+  background: #fbfaf5;
+  border: 1px solid #e5e8df;
+  padding: 26px;
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.market-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(27, 71, 46, 0.08);
+}
+.market-icon {
+  font-size: 30px;
+  margin-bottom: 14px;
+}
+.market-card h3 {
+  font-size: 17px;
+  margin: 0 0 10px 0;
+  color: #1d402b;
+}
+.market-card p {
+  font-size: 12px;
+  line-height: 1.7;
+  color: #6d786d;
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .market-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+  .market-grid { grid-template-columns: 1fr; }
 }
