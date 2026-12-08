@@ -119,34 +119,128 @@
       </div>
     </section>
 
-    <section id="products">
-      <p class="num">05 — OUR PRODUCTS</p>
-      <p class="eyebrow">ҮШ ТӘЖІРИБЕЛІК ҮЛГІ</p>
-      <h2>Құрам өзгереді. <em>Қасиеттер зерттеледі.</em></h2>
-      <div class="cards product-grid">
-        <article class="product">
-          <div class="sample a">A</div>
-          <h3>A — Негізгі пленка</h3>
-          <b>Пектин + су</b>
-          <p>Глицеринсіз базалық құрам. Сыртқы түрі мен тұтастығын бағалау.</p>
-          <button data-product="a">Толығырақ ↗</button>
-        </article>
-        <article class="product">
-          <div class="sample b">B</div>
-          <h3>B — Иілгіштік үлгісі</h3>
-          <b>Пектин + су + аз глицерин</b>
-          <p>Глицериннің аз мөлшерінің иілгіштікке ықпалын зерттеу.</p>
-          <button data-product="b">Толығырақ ↗</button>
-        </article>
-        <article class="product">
-          <div class="sample c">C</div>
-          <h3>C — Құрам әсері</h3>
-          <b>Пектин + су + көбірек глицерин</b>
-          <p>Глицерин мөлшері артқандағы қасиеттердің өзгерісін салыстыру.</p>
-          <button data-product="c">Толығырақ ↗</button>
-        </article>
+    <section class="pale" id="process">
+      <p class="eyebrow">ӨНДІРІС ПРОЦЕСІ</p>
+      <h2>Шикізаттан дайын <em>үлгіге дейін.</em></h2>
+      <p class="note">Бұл — жоспарланған өндірістік ағын. Нақты технологиялық режимдер зертханалық хаттамаға сай бекітіледі.</p>
+
+      <!-- Прогресс жолағы -->
+      <div class="proc-progress-wrap">
+        <div class="proc-progress-bar" id="procProgressBar"></div>
       </div>
-      <div class="notice"><b>Ғылыми адалдық:</b> нақты сынақ нәтижелерін өз өлшемдеріңмен толтырыңдар. Ойдан сан қоспаңдар.</div>
+
+      <!-- 6 интерактивті кезең -->
+      <div class="proc-stepper" id="procStepper">
+        <button type="button" class="proc-step active" data-step="0"
+          data-title="01 — Шикізатты қабылдау"
+          data-sub="Цитрус қабықтарын жинау, сұрыптау және тазарту"
+          data-detail="Серіктес кәсіпорындар мен кафелерден түскен мандарин, апельсин және лимон қабықтары бөтен қоспалардан тазартылып, бүтіндігі мен тазалығы бойынша сұрыпталады."
+          data-output="Нәтиже: Өңдеуге дайын таза цитрус қабығы партиясы">
+          <span class="proc-num">01</span>
+          <span class="proc-ico">🍊</span>
+          <span class="proc-name">Шикізатты қабылдау</span>
+        </button>
+
+        <button type="button" class="proc-step" data-step="1"
+          data-title="02 — Дайындау және кептіру"
+          data-sub="Қабықты технологиялық процеске дайындау"
+          data-detail="Тазартылған қабықтар ұсақталып, кептіру шкафында ылғалдылығы тұрақтандырылады. Бұл шикізатты сақтау мерзімін ұзартып, пектинді тиімді бөлуге жағдай жасайды."
+          data-output="Нәтиже: Кептірілген, ұнтақтауға дайын шикізат">
+          <span class="proc-num">02</span>
+          <span class="proc-ico">🌡️</span>
+          <span class="proc-name">Дайындау және кептіру</span>
+        </button>
+
+        <button type="button" class="proc-step" data-step="2"
+          data-title="03 — Пектинді бөліп алу"
+          data-sub="Зертханалық әдіспен пектинді бөліп алу және сүзу"
+          data-detail="Экстракциялық ыдыста және су моншасында бақыланатын температура мен pH деңгейінде пектин бөлініп алынады, содан кейін сүзгілеу жүйесі арқылы тазартылады."
+          data-output="Нәтиже: Тазартылған табиғи пектин негізі">
+          <span class="proc-num">03</span>
+          <span class="proc-ico">🧪</span>
+          <span class="proc-name">Пектинді бөліп алу</span>
+        </button>
+
+        <button type="button" class="proc-step" data-step="3"
+          data-title="04 — Қоспаны дайындау"
+          data-sub="Пектин, су және таңдалған мөлшердегі глицеринді араластыру"
+          data-detail="Дәлдігі жоғары таразымен өлшенген пектин, су және пластификатор ретіндегі глицерин магнитті араластырғышта біркелкі консистенцияға жеткенше араластырылады (A, B, C үлгілері бойынша)."
+          data-output="Нәтиже: Біртекті биополимерлі құйма қоспа">
+          <span class="proc-num">04</span>
+          <span class="proc-ico">🌀</span>
+          <span class="proc-name">Қоспаны дайындау</span>
+        </button>
+
+        <button type="button" class="proc-step" data-step="4"
+          data-title="05 — Қалыпқа құю және кептіру"
+          data-sub="Қоспаны қалыпқа құйып, пленка үлгісін алу"
+          data-detail="Дайын қоспа арнайы қалыптар мен құю үстеліне жайылып, пленка кептіру шкафында кептіріледі. Нәтижесінде иілгіш әрі жұқа биоыдырайтын пленка парақтары қалыптасады."
+          data-output="Нәтиже: Алғашқы биопленка үлгілері">
+          <span class="proc-num">05</span>
+          <span class="proc-ico">📐</span>
+          <span class="proc-name">Қалыпқа құю және кептіру</span>
+        </button>
+
+        <button type="button" class="proc-step" data-step="5"
+          data-title="06 — Сапаны бағалау"
+          data-sub="Сыртқы түрі, біркелкілігі, қалыңдығы, тұтастығы мен механикалық қасиеттерін зерттеу"
+          data-detail="Әр үлгінің мөлдірлігі, бетінің тегістігі, қалыңдығы, иілгіштігі мен беріктігі салыстырылып, нарыққа ұсынуға жарамды формула анықталады."
+          data-output="Нәтиже: Сыналған және бекітілген қаптама үлгісі">
+          <span class="proc-num">06</span>
+          <span class="proc-ico">✅</span>
+          <span class="proc-name">Сапаны бағалау</span>
+        </button>
+      </div>
+
+      <!-- Белсенді кезеңнің сипаттамасы -->
+      <div class="proc-detail-box" id="procDetailBox">
+        <div class="proc-detail-top">
+          <span class="proc-pill" id="procPill">КЕЗЕҢ 01 / 06</span>
+          <span class="proc-output" id="procOutput">Нәтиже: Өңдеуге дайын таза цитрус қабығы партиясы</span>
+        </div>
+        <h3 id="procDetailTitle">01 — Шикізатты қабылдау</h3>
+        <p class="proc-detail-sub" id="procDetailSub">Цитрус қабықтарын жинау, сұрыптау және тазарту</p>
+        <p class="proc-detail-text" id="procDetailText">Серіктес кәсіпорындар мен кафелерден түскен мандарин, апельсин және лимон қабықтары бөтен қоспалардан тазартылып, бүтіндігі мен тазалығы бойынша сұрыпталады.</p>
+      </div>
+
+      <!-- Креативті 3 минуттық YouTube видео-модулі (w4zzXsA2mKE бекітілген) -->
+      <div class="yt-showcase" id="ytShowcase" data-yt-id="w4zzXsA2mKE">
+        <div class="yt-left">
+          <div class="yt-badge-row">
+            <span class="yt-live-dot"></span>
+            <span class="yt-badge">3 МИН • БЕЙНЕ-ШОЛУ</span>
+          </div>
+          <h3>Өндірісті жанды <em>көргіңіз келе ме?</em></h3>
+          <p class="yt-lead">Цитрус қабығынан пектин бөліп алу мен алғашқы биопленканы құю сәттері жинақталған 3 минуттық бейнеролик.</p>
+
+          <div class="yt-chapters">
+            <div class="yt-chap"><span>00:00</span> Шикізат & кептіру</div>
+            <div class="yt-chap"><span>01:05</span> Пектин & қоспа</div>
+            <div class="yt-chap"><span>02:05</span> Қалып & сапа сынауы</div>
+          </div>
+
+          <div class="yt-actions">
+            <button type="button" id="ytOpenBtn" class="yt-apply-btn">▶ Видеоны осында ашу</button>
+            <a href="https://youtu.be/w4zzXsA2mKE?si=5fONWWhSRS19laiW" target="_blank" rel="noopener noreferrer" class="yt-ext-link">YouTube-та ашу ↗</a>
+          </div>
+          <p class="yt-hint" id="ytHint">Жоба қорғау кезінде постердегі батырманы бассаңыз, бейнеролик дәл осы экранда қосылады.</p>
+        </div>
+
+        <div class="yt-right">
+          <div class="yt-screen" id="ytScreen">
+            <div class="yt-poster" id="ytPoster">
+              <div class="yt-poster-tag">BIOCITRUS LAB • 03:00</div>
+              <button type="button" class="yt-play-btn" id="ytPlayBtn" aria-label="Видеоны ойнату">
+                <span class="yt-play-triangle">▶</span>
+              </button>
+              <div class="yt-poster-title">Өндіріс процесінің 3 минуттық хроникасы</div>
+              <div class="yt-poster-sub">Басып, өндіріс кезеңдерін бейнероликтен көріңіз</div>
+            </div>
+
+            <div class="yt-player-wrap" id="ytPlayerWrap"></div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <section class="pale" id="factory">
