@@ -95,3 +95,68 @@ eqTabs.forEach(tab => {
     });
   });
 });
+/* ӨНДІРІС ПРОЦЕСІ — 6 КЕЗЕҢДІК АУЫСТЫРҒЫШ */
+const procSteps = document.querySelectorAll('.proc-step');
+const procBar = document.getElementById('procProgressBar');
+const procPill = document.getElementById('procPill');
+const procOutput = document.getElementById('procOutput');
+const procTitle = document.getElementById('procDetailTitle');
+const procSub = document.getElementById('procDetailSub');
+const procText = document.getElementById('procDetailText');
+const procBox = document.getElementById('procDetailBox');
+
+if (procSteps.length && procBar) {
+  procSteps.forEach((step, idx) => {
+    step.addEventListener('click', () => {
+      procSteps.forEach(s => s.classList.remove('active'));
+      step.classList.add('active');
+
+      const percent = ((idx + 1) / procSteps.length) * 100;
+      procBar.style.width = `${percent}%`;
+
+      procPill.textContent = `КЕЗЕҢ 0${idx + 1} / 06`;
+      procOutput.textContent = step.dataset.output;
+      procTitle.textContent = step.dataset.title;
+      procSub.textContent = step.dataset.sub;
+      procText.textContent = step.dataset.detail;
+
+      if (procBox) {
+        procBox.style.animation = 'none';
+        void procBox.offsetWidth;
+        procBox.style.animation = 'procFade 0.35s ease';
+      }
+    });
+  });
+}
+
+/* КРЕАТИВТІ YOUTUBE ВИДЕО-ПЛЕЕР (w4zzXsA2mKE) */
+const ytShowcase = document.getElementById('ytShowcase');
+const ytOpenBtn = document.getElementById('ytOpenBtn');
+const ytPlayBtn = document.getElementById('ytPlayBtn');
+const ytPoster = document.getElementById('ytPoster');
+const ytPlayerWrap = document.getElementById('ytPlayerWrap');
+const ytHint = document.getElementById('ytHint');
+
+function playBioCitrusVideo() {
+  const videoId = ytShowcase?.dataset.ytId || 'w4zzXsA2mKE';
+  if (!ytPlayerWrap) return;
+
+  if (!ytPlayerWrap.querySelector('iframe')) {
+    ytPlayerWrap.innerHTML = `
+      <iframe
+        src="https://www.youtube.com/embed/${videoId}?autoplay=1&rel=0"
+        title="BioCitrus — Өндіріс процесі (3 мин)"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen>
+      </iframe>
+    `;
+  }
+  if (ytPoster) ytPoster.classList.add('hidden');
+  if (ytHint) {
+    ytHint.textContent = 'Бейнеролик іске қосылды. Толық экранға ашу үшін видеоның төменгі оң жақ белгісін басыңыз.';
+    ytHint.style.color = '#9be3b4';
+  }
+}
+
+if (ytPlayBtn) ytPlayBtn.addEventListener('click', playBioCitrusVideo);
+if (ytOpenBtn) ytOpenBtn.addEventListener('click', playBioCitrusVideo);
