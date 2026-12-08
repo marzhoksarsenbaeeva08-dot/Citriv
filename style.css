@@ -1414,3 +1414,117 @@ footer span, footer > a:last-child { font-size: 9px; color: #858e80; text-decora
     height: 230px;
   }
 }
+/* ҰЗЫН ТАҚЫРЫП + АСТЫНДА ТОЛЫҚ ЕНДІ АЛАТЫН ФОТО */
+#home.hero {
+  display: block;
+  width: 100%;
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 40px 20px 56px;
+  box-sizing: border-box;
+  clear: both;
+}
+
+.hero-full-wrap {
+  width: 100%;
+}
+
+.hero-badge {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #b87314;
+  background: #fdf4e4;
+  border: 1px solid #f0d399;
+  padding: 6px 14px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+
+#home.hero h1 {
+  font-size: clamp(28px, 3.4vw, 44px);
+  line-height: 1.2;
+  color: #162b1e;
+  margin: 0 0 14px;
+  max-width: 100%;
+}
+
+#home.hero h1 em {
+  color: #1b432c;
+  font-style: italic;
+}
+
+#home.hero .lead {
+  font-size: 15px;
+  line-height: 1.65;
+  color: #4f5e52;
+  margin: 0 0 22px;
+  max-width: 820px;
+}
+
+.hero-btn-row {
+  margin-bottom: 24px;
+}
+
+.hero-btn-row .btn {
+  margin: 0;
+}
+
+/* Толық енді алатын фото */
+.hero-photo-wide {
+  width: 100%;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid #dce4d7;
+  background: #143321;
+  box-shadow: 0 18px 40px rgba(20, 51, 33, 0.14);
+  cursor: pointer;
+}
+
+.hero-photo-wide img {
+  width: 100%;
+  height: auto;
+  max-height: 520px;
+  object-fit: cover;
+  display: block;
+}
+
+.hero-wide-fallback {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 260px;
+  padding: 28px;
+  background: linear-gradient(135deg, #1b432c 0%, #10281a 100%);
+  color: #ffffff;
+  gap: 8px;
+}
+
+.hwf-label {
+  font-size: 10px;
+  letter-spacing: 1.8px;
+  color: #f2a33a;
+  font-weight: bold;
+}
+
+.hwf-title {
+  font-size: 18px;
+  color: #ffffff;
+}
+
+.hwf-sub {
+  font-size: 12px;
+  color: #cde0d1;
+}
+
+@media (max-width: 600px) {
+  #home.hero {
+    padding: 28px 16px 40px;
+  }
+  .hero-photo-wide img {
+    max-height: 300px;
+  }
+}
