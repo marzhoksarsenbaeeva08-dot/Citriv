@@ -49,3 +49,29 @@ function calc() {
 
 [revenue, rate, fixed].forEach(x => x.addEventListener('input', calc));
 calc();
+const compPhoto = document.getElementById('companyPhoto');
+const qModal = document.getElementById('quoteModal');
+const qClose = document.getElementById('quoteClose');
+
+if (compPhoto && qModal) {
+  compPhoto.addEventListener('click', () => {
+    qModal.classList.add('show');
+  });
+
+  qClose.addEventListener('click', (e) => {
+    e.stopPropagation();
+    qModal.classList.remove('show');
+  });
+
+  qModal.addEventListener('click', (e) => {
+    if (e.target === qModal) {
+      qModal.classList.remove('show');
+    }
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      qModal.classList.remove('show');
+    }
+  });
+}
