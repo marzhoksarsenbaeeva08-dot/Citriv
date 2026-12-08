@@ -13,7 +13,7 @@ nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
 
 const details = {
   a: { tag: 'SAMPLE A', title: 'Негізгі пленка', text: 'Пектин мен судан дайындалатын глицеринсіз базалық үлгі. Сыртқы түрі, біркелкілігі, қалыңдығы және тұтастығы бағаланады.', formula: 'Құрамы: пектин + су' },
-  b: { tag: 'SAMPLE B', title: 'Иілгіштік үлгісі', text: 'Пектин мен суға аз мөлшерде глицерин қосылады. Глицериннің иілгіштікке ықпалы зерттеледі.', formula: 'Құрамы: пектин + су + аз глицерин' },
+  b: { tag: 'SAMPLE B', title: 'Иілгіштік үлгісі', text: 'Пектин мен суға аз мөлшерде глицерин қосылады. Глицериннің аз мөлшерінің иілгіштікке ықпалы зерттеледі.', formula: 'Құрамы: пектин + су + аз глицерин' },
   c: { tag: 'SAMPLE C', title: 'Құрам әсерін зерттеу', text: 'Бұл үлгіде глицерин мөлшері B үлгісіне қарағанда көбірек. Екі үлгінің қасиеттері салыстырылады.', formula: 'Құрамы: пектин + су + көбірек глицерин' }
 };
 
@@ -49,6 +49,7 @@ function calc() {
 
 [revenue, rate, fixed].forEach(x => x.addEventListener('input', calc));
 calc();
+
 const compPhoto = document.getElementById('companyPhoto');
 const qModal = document.getElementById('quoteModal');
 const qClose = document.getElementById('quoteClose');
