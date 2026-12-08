@@ -612,5 +612,86 @@
   </div>
 
   <script src="script.js"></script>
+<script>
+(function () {
+  const steps = document.querySelectorAll('#procStepper .proc-step');
+  const bar = document.getElementById('procProgressBar');
+  const pill = document.getElementById('procPill');
+  const output = document.getElementById('procOutput');
+  const title = document.getElementById('procDetailTitle');
+  const sub = document.getElementById('procDetailSub');
+  const text = document.getElementById('procDetailText');
+  const box = document.getElementById('procDetailBox');
+
+  if (!steps.length) return;
+
+  function activateStep(idx) {
+    steps.forEach((s, i) => {
+      s.classList.toggle('active', i === idx);
+    });
+
+    const activeStep = steps[idx];
+    if (!activeStep) return;
+
+    if (bar) {
+      bar.style.width = (((idx + 1) / steps.length) * 100) + '%';
+    }
+    if (pill) {
+      pill.textContent = 'КЕЗЕҢ 0' + (idx + 1) + ' / 0' + steps.length;
+    }
+    if (output && activeStep.dataset.output) {
+      output.textContent = activeStep.dataset.output;
+    }
+    if (title && activeStep.dataset.title) {
+      title.textContent = activeStep.dataset.title;
+    }
+    if (sub && activeStep.dataset.sub) {
+      sub.textContent = activeStep.dataset.sub;
+    }
+    if (text && activeStep.dataset.detail) {
+      text.textContent = activeStep.dataset.detail;
+    }
+    if (box) {
+      box.style.animation = 'none';
+      void box.offsetWidth;
+      box.style.animation = 'procFade 0.35s ease';
+    }
+  }
+
+  steps.forEach((step, idx) => {
+    step.addEventListener('click', function (e) {
+      e.preventDefault();
+      activateStep(idx);
+    });
+  });
+
+  // Видео батырмалары да жұмыс істеуі үшін
+  const openBtn = document.getElementById('ytOpenBtn');
+  const playBtn = document.getElementById('ytPlayBtn');
+  const poster = document.getElementById('ytPoster');
+  const wrap = document.getElementById('ytPlayerWrap');
+  const showcase = document.getElementById('ytShowcase');
+  const hint = document.getElementById('ytHint');
+
+  function startVideo() {
+    const vid = (showcase && showcase.dataset.ytId) ? showcase.dataset.ytId : 'w4zzXsA2mKE';
+    if (wrap && !wrap.querySelector('iframe')) {
+      wrap.innerHTML =
+        '<iframe src="https://www.youtube.com/embed/' + vid + '?autoplay=1&rel=0" ' +
+        'title="BioCitrus — Өндіріс процесі (3 мин)" ' +
+        'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" ' +
+        'allowfullscreen></iframe>';
+    }
+    if (poster) poster.classList.add('hidden');
+    if (hint) {
+      hint.textContent = 'Бейнеролик іске қосылды.';
+      hint.style.color = '#9be3b4';
+    }
+  }
+
+  if (openBtn) openBtn.addEventListener('click', startVideo);
+  if (playBtn) playBtn.addEventListener('click', startVideo);
+})();
+</script>
 </body>
 </html>
