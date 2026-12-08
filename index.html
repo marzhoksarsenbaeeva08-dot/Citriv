@@ -13,42 +13,67 @@
     <button id="menuBtn" aria-label="Мәзір">☰</button>
     <nav id="nav">
       <a href="#about">Біз туралы</a>
-      <a href="#technology">Технология</a>
+      <a href="#team">Команда</a>
       <a href="#process">Өндіріс</a>
       <a href="#factory">Цех</a>
       <a href="#equipment">Жабдықтар</a>
       <a href="#finance">Қаржы</a>
-      <a href="#team">Команда</a>
+      <a href="#markets">Нарық</a>
     </nav>
     <a class="contact-link" href="#contact">Байланысу ↗</a>
   </header>
 
   <main>
     <section class="hero" id="home">
-      <div class="hero-full-wrap">
-        <span class="hero-badge">BIOCITRUS · ALMATY</span>
+      <div class="hero-left-col">
+        <div class="hero-tag">BIOCITRUS · ALMATY</div>
 
-        <h1>Цитрус қалдықтарын — <em>табиғи биоыдырайтын қаптамаға</em> айналдыратын инновациялық шешім.</h1>
+        <h1>Цитрус қалдықтарын — <em>табиғи биоыдырайтын қаптамаға</em> айналдыратын шешім.</h1>
 
-        <p class="lead">Күнделікті тасталатын мандарин, апельсин және лимон қабығындағы пектин негізінде экологиялық биопленка әзірлейтін стартап-жоба.</p>
+        <p class="lead">Күнделікті тасталатын мандарин, апельсин және лимон қабығындағы табиғи пектин негізінде экологиялық биопленка жасауға бағытталған жоба.</p>
 
-        <div class="hero-btn-row">
+        <div class="hero-cta">
           <a class="btn" href="#about">Жобаны таныстыру ↓</a>
         </div>
 
-        <!-- Толық енді алатын фото-блок -->
-        <div class="hero-photo-wide" id="companyPhoto" role="button" tabindex="0" aria-label="BioCitrus ұранын ашу">
-          <img src="images/company.jpg" alt="BioCitrus компаниясы және ғимараты"
-            onerror="this.style.display='none'; document.getElementById('heroWideFallback').style.display='flex';">
+        <!-- Тақырып пен батырманың дәл астындағы фото-блок -->
+        <div class="hero-photo-under" id="companyPhoto" role="button" tabindex="0" aria-label="BioCitrus ұранын ашу">
+          <img src="images/company.jpg" alt="BioCitrus компаниясы және зертхана"
+            onerror="this.style.display='none'; document.getElementById('heroPhotoFallback').style.display='flex';">
 
-          <div class="hero-wide-fallback" id="heroWideFallback">
-            <span class="hwf-label">ФОТО ОРНЫ · IMAGES/COMPANY.JPG</span>
-            <strong class="hwf-title">Компания фотосын осы жерге жүктеңіз</strong>
-            <small class="hwf-sub">Басып, BioCitrus ұранын көріңіз 👆</small>
+          <div class="hero-photo-fallback" id="heroPhotoFallback">
+            <div class="hpf-top">
+              <span>BIOCITRUS PHOTO SLOT</span>
+              <b>Басып көр 👆</b>
+            </div>
+            <div class="hpf-mid">
+              <span>🍊 → 🧪 → 🌿</span>
+              <strong>Компания фотосын <code>images/company.jpg</code> етіп жүктеңіз</strong>
+              <small>Сурет жүктелгенде осы орында бірден ашылады</small>
+            </div>
+          </div>
+
+          <div class="hero-photo-bar">
+            <span>BIOCITRUS · ЭКО-ҚАПТАМА</span>
+            <b>Ұранды ашу 👆</b>
           </div>
         </div>
       </div>
+
+      <div class="hero-right-col">
+        <div class="hero-side-card">
+          <span class="hsc-label">НЕГІЗГІ ИДЕЯ</span>
+          <h3>Қалдықтан — <em>жаңа материал</em></h3>
+          <p>Пектин + су + глицерин үйлесімі арқылы пластикке балама болатын биопленка үлгілерін зерттейміз.</p>
+          <ul class="hsc-list">
+            <li><span>01</span> Цитрус қабығын жинау және өңдеу</li>
+            <li><span>02</span> Табиғи пектин негізін бөліп алу</li>
+            <li><span>03</span> Биопленка үлгілерін қалыптастыру</li>
+          </ul>
+        </div>
+      </div>
     </section>
+
     <section id="about">
       <p class="num">01 — ABOUT US</p>
       <div class="two">
@@ -70,8 +95,27 @@
       </div>
     </section>
 
-    <section class="pale" id="problem">
-      <p class="num">02 — THE CHALLENGE</p>
+    <section class="pale" id="team">
+      <p class="num">02 — OUR TEAM</p>
+      <p class="eyebrow">ТӨРТ ҚҰРЫЛТАЙШЫ</p>
+      <h2>Бір идея. <em>Төрт бағыт.</em></h2>
+      <p class="note">BioCitrus жобасын 2028 жылы іске қосуға бағытталған негізгі команда.</p>
+      <div class="cards team-grid">
+        <article><div class="role">CEO</div><h3>Сарсенбаева Маржан</h3><b>Бас директор</b><p>Стратегия, серіктестік, команда және жалпы басқару.</p></article>
+        <article><div class="role orange-role">BIO</div><h3>Саябек Айжан</h3><b>Биотехнолог</b><p>Технология, зерттеу, өнім сапасы және сынақтар.</p></article>
+        <article><div class="role">CFO</div><h3>Рысбек Перизат</h3><b>Қаржы директоры</b><p>Бюджет, кіріс-шығыс және бухгалтерлік бақылау.</p></article>
+        <article><div class="role orange-role">MKT</div><h3>Абылай Айзере</h3><b>Маркетинг директоры</b><p>Бренд, жарнама, сайт және клиенттер.</p></article>
+      </div>
+      <div class="staff">
+        <b>4 құрылтайшы</b>
+        <b>4 жалдамалы қызметкер</b>
+        <b>8 адамдық команда</b>
+        <p>Қосымша қызметкерлер: 2 өндіріс операторы, 1 зертхана маманы, 1 қаптау/қойма қызметкері. Бухгалтерлік қызметті бастапқыда аутсорсингке беру қарастырылады.</p>
+      </div>
+    </section>
+
+    <section id="problem">
+      <p class="num">03 — THE CHALLENGE</p>
       <p class="eyebrow">НЕГЕ БҰЛ МАҢЫЗДЫ?</p>
       <h2>Екі мәселе. <em>Бір мүмкіндік.</em></h2>
       <div class="cards two-cards">
@@ -89,26 +133,113 @@
       <p class="note">Нақты экологиялық әсерді бағалау үшін жергілікті қалдық көлемі мен өмірлік цикл деректері қажет.</p>
     </section>
 
-    <section id="solution">
-      <p class="num">03 — OUR SOLUTION</p>
-      <div class="two">
+    <section class="pale" id="solution">
+      <p class="num">04 — OUR SOLUTION</p>
+
+      <div class="sol-header">
         <div>
           <p class="eyebrow">БІЗДІҢ ШЕШІМІМІЗ</p>
           <h2>Цитрус қабығынан — <em>пектин пленкасы.</em></h2>
         </div>
-        <div>
-          <p class="big">Пектин — өсімдік тіндерінде кездесетін табиғи полисахарид. Ол гель түзуші қасиетіне байланысты материалтануда да зерттеледі.</p>
-          <p>BioCitrus жобасында пектин су және глицеринмен біріктіріліп, пленка үлгілерін дайындауға пайдаланылады. Өнімнің нақты қолданылу саласы сынақ нәтижелеріне қарай анықталады.</p>
+        <p class="sol-lead">Пектин — өсімдік тіндерінде кездесетін табиғи полисахарид. Оны су және глицеринмен дәл пропорцияда біріктіру арқылы пластикке балама болатын биопленка үлгілерін жасаймыз.</p>
+      </div>
+
+      <div class="sol-lab-grid">
+        <div class="sol-formula-card">
+          <span class="sol-card-tag">БИОПОЛИМЕР ФОРМУЛАСЫ</span>
+          <h3>Құрамындағы 3 негізгі элемент</h3>
+
+          <div class="sol-ingredients">
+            <div class="sol-ing">
+              <div class="sol-ing-ico">🍊</div>
+              <div>
+                <b>Табиғи пектин</b>
+                <span>Негізгі қаңқа мен беріктік беретін биополимер</span>
+              </div>
+            </div>
+
+            <div class="sol-plus">+</div>
+
+            <div class="sol-ing">
+              <div class="sol-ing-ico">💧</div>
+              <div>
+                <b>Тазартылған су</b>
+                <span>Біркелкі ерітінді мен тегіс қабат түзуші орта</span>
+              </div>
+            </div>
+
+            <div class="sol-plus">+</div>
+
+            <div class="sol-ing">
+              <div class="sol-ing-ico">🧪</div>
+              <div>
+                <b>Глицерин (пластификатор)</b>
+                <span>Пленканың сынғыштығын азайтып, иілгіштік береді</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="sol-samples-card">
+          <div class="sol-samples-top">
+            <span class="sol-card-tag dark">ТӘЖІРИБЕЛІК ҮЛГІЛЕР</span>
+            <div class="sol-tabs" id="solTabs">
+              <button type="button" class="sol-tab active" data-sample="A">Үлгі A</button>
+              <button type="button" class="sol-tab" data-sample="B">Үлгі B</button>
+              <button type="button" class="sol-tab" data-sample="C">Үлгі C</button>
+            </div>
+          </div>
+
+          <h3 id="solSampleTitle">Үлгі A — Базалық мөлдір пленка</h3>
+          <p id="solSampleDesc">Құрғақ өнімдер мен жеңіл орамаларға арналған тегіс, мөлдірлігі жоғары бастапқы құрам.</p>
+
+          <div class="sol-bars">
+            <div class="sol-bar-row">
+              <span>Иілгіштік деңгейі</span>
+              <div class="sol-track"><i id="solBarFlex" style="width: 72%"></i></div>
+            </div>
+            <div class="sol-bar-row">
+              <span>Мөлдірлік және тегістік</span>
+              <div class="sol-track"><i id="solBarClear" style="width: 85%"></i></div>
+            </div>
+            <div class="sol-bar-row">
+              <span>Құрылымдық беріктік</span>
+              <div class="sol-track"><i id="solBarStrong" style="width: 68%"></i></div>
+            </div>
+          </div>
+
+          <small class="sol-sample-note">Нақты қолданылу саласы зертханалық сынақ нәтижелеріне қарай бекітіледі.</small>
         </div>
       </div>
-      <div class="steps">
-        <div><b>01</b>Цитрус қабығы</div><i>→</i>
-        <div><b>02</b>Пектин алу</div><i>→</i>
-        <div><b>03</b>Қоспа дайындау</div><i>→</i>
-        <div><b>04</b>Пленка үлгісі</div>
+
+      <div class="sol-flow">
+        <article class="sol-step">
+          <div class="sol-step-head"><b>01</b><span>🍊</span></div>
+          <h4>Цитрус қабығы</h4>
+          <p>Мандарин, апельсин және лимон қабығын сұрыптау</p>
+        </article>
+
+        <article class="sol-step">
+          <div class="sol-step-head"><b>02</b><span>⚗️</span></div>
+          <h4>Пектин алу</h4>
+          <p>Шикізаттан табиғи полисахаридті бөліп алу</p>
+        </article>
+
+        <article class="sol-step">
+          <div class="sol-step-head"><b>03</b><span>🌀</span></div>
+          <h4>Қоспа дайындау</h4>
+          <p>Пектин, су және глицеринді дәл мөлшерде араластыру</p>
+        </article>
+
+        <article class="sol-step active">
+          <div class="sol-step-head"><b>04</b><span>🌿</span></div>
+          <h4>Пленка үлгісі</h4>
+          <p>Қалыпқа құйып кептірілген дайын биоқаптама</p>
+        </article>
       </div>
     </section>
-    <section class="pale" id="process">
+
+    <section id="process">
       <p class="num">05 — PRODUCTION PROCESS</p>
       <p class="eyebrow">ӨНДІРІС ПРОЦЕСІ</p>
       <h2>Шикізаттан дайын <em>үлгіге дейін.</em></h2>
@@ -390,27 +521,8 @@
       </div>
     </section>
 
-    <section class="pale" id="team">
-      <p class="num">08 — OUR TEAM</p>
-      <p class="eyebrow">ТӨРТ ҚҰРЫЛТАЙШЫ</p>
-      <h2>Бір идея. <em>Төрт бағыт.</em></h2>
-      <p class="note">«Құрылтайшы 1–4» орнына нақты есімдеріңді жазыңдар.</p>
-      <div class="cards team-grid">
-        <article><div class="role">CEO</div><h3>Құрылтайшы 1</h3><b>Бас директор</b><p>Стратегия, серіктестік, команда және жалпы басқару.</p></article>
-        <article><div class="role orange-role">BIO</div><h3>Құрылтайшы 2</h3><b>Биотехнолог</b><p>Технология, зерттеу, өнім сапасы және сынақтар.</p></article>
-        <article><div class="role">CFO</div><h3>Құрылтайшы 3</h3><b>Қаржы директоры</b><p>Бюджет, кіріс-шығыс және бухгалтерлік бақылау.</p></article>
-        <article><div class="role orange-role">MKT</div><h3>Құрылтайшы 4</h3><b>Маркетинг директоры</b><p>Бренд, жарнама, сайт және клиенттер.</p></article>
-      </div>
-      <div class="staff">
-        <b>4 құрылтайшы</b>
-        <b>4 жалдамалы қызметкер</b>
-        <b>8 адамдық команда</b>
-        <p>Қосымша қызметкерлер: 2 өндіріс операторы, 1 зертхана маманы, 1 қаптау/қойма қызметкері. Бухгалтерлік қызметті бастапқыда аутсорсингке беру қарастырылады.</p>
-      </div>
-    </section>
-
-    <section id="finance">
-      <p class="num">09 — FINANCIAL PLAN</p>
+    <section class="pale" id="finance">
+      <p class="num">08 — FINANCIAL PLAN</p>
       <div class="two">
         <div>
           <p class="eyebrow">БАСТАПҚЫ ИНВЕСТИЦИЯ</p>
@@ -455,8 +567,8 @@
       </div>
     </section>
 
-    <section class="pale" id="roadmap">
-      <p class="num">10 — ROADMAP</p>
+    <section id="roadmap">
+      <p class="num">09 — ROADMAP</p>
       <p class="eyebrow">2028 ЖЫЛҒА АРНАЛҒАН ЖОСПАР</p>
       <h2>Кезең-кезеңімен <em>іске қосу.</em></h2>
       <div class="roadmap">
@@ -471,7 +583,7 @@
     </section>
 
     <section class="impact">
-      <p class="num">11 — OUR PRINCIPLES</p>
+      <p class="num">10 — OUR PRINCIPLES</p>
       <h2>Тұрақты болашақ <em>жауапты таңдаудан басталады.</em></h2>
       <p>Біз цитрус қалдықтарын қайта пайдалануды, ғылыми дәлелге сүйенуді және өнімнің экологиялық қасиеттерін нақты сынақпен растауды маңызды санаймыз.</p>
       <div class="chips">
@@ -482,7 +594,7 @@
     </section>
 
     <section class="pale" id="markets">
-      <p class="num">12 — TARGET MARKETS</p>
+      <p class="num">11 — TARGET MARKETS</p>
       <p class="eyebrow">СЕРІКТЕСТІК ЖӘНЕ ҚОЛДАНУ АЯСЫ</p>
       <h2>BioCitrus өнімдерін <em>қайда ұсынамыз?</em></h2>
       <p class="note">Біздің биоыдырайтын пектин пленкаларымыз әртүрлі саладағы компанияларға экологиялық қаптама ретінде ұсынылады:</p>
@@ -551,7 +663,7 @@
     </section>
 
     <section id="contact">
-      <p class="num">13 — CONTACT</p>
+      <p class="num">12 — CONTACT</p>
       <div class="contact-box">
         <div>
           <p class="eyebrow">LET'S BUILD A GREENER FUTURE</p>
@@ -599,7 +711,7 @@
   <script src="script.js"></script>
   <script>
   (function () {
-    function initProcessAndVideo() {
+    function initInteractiveModules() {
       const steps = document.querySelectorAll('#procStepper .proc-step');
       const bar = document.getElementById('procProgressBar');
       const pill = document.getElementById('procPill');
@@ -648,6 +760,51 @@
         });
       });
 
+      const solTabs = document.querySelectorAll('#solTabs .sol-tab');
+      const solTitle = document.getElementById('solSampleTitle');
+      const solDesc = document.getElementById('solSampleDesc');
+      const barFlex = document.getElementById('solBarFlex');
+      const barClear = document.getElementById('solBarClear');
+      const barStrong = document.getElementById('solBarStrong');
+
+      const sampleData = {
+        A: {
+          title: 'Үлгі A — Базалық мөлдір пленка',
+          desc: 'Құрғақ өнімдер мен жеңіл орамаларға арналған тегіс, мөлдірлігі жоғары бастапқы құрам.',
+          flex: '72%',
+          clear: '85%',
+          strong: '68%'
+        },
+        B: {
+          title: 'Үлгі B — Жоғары иілгіш пластикалық құрам',
+          desc: 'Глицерин үлесі арттырылған, бүктеу мен орауға төзімді жұмсақ биопленка нұсқасы.',
+          flex: '92%',
+          clear: '76%',
+          strong: '74%'
+        },
+        C: {
+          title: 'Үлгі C — Тығыз және берік қаптама үлгісі',
+          desc: 'Пектин концентрациясы жоғары, пішінін жақсы ұстайтын тығыздалған био-парақ.',
+          flex: '64%',
+          clear: '70%',
+          strong: '90%'
+        }
+      };
+
+      solTabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          solTabs.forEach(function (t) { t.classList.remove('active'); });
+          tab.classList.add('active');
+          const d = sampleData[tab.dataset.sample];
+          if (!d) return;
+          if (solTitle) solTitle.textContent = d.title;
+          if (solDesc) solDesc.textContent = d.desc;
+          if (barFlex) barFlex.style.width = d.flex;
+          if (barClear) barClear.style.width = d.clear;
+          if (barStrong) barStrong.style.width = d.strong;
+        });
+      });
+
       const openBtn = document.getElementById('ytOpenBtn');
       const playBtn = document.getElementById('ytPlayBtn');
       const poster = document.getElementById('ytPoster');
@@ -676,11 +833,11 @@
     }
 
     if (document.readyState === 'loading') {
-      document.addEventListener('DOMContentLoaded', initProcessAndVideo);
+      document.addEventListener('DOMContentLoaded', initInteractiveModules);
     } else {
-      initProcessAndVideo();
+      initInteractiveModules();
     }
   })();
   </script>
 </body>
-</html>
+  </html>
